@@ -15,7 +15,7 @@ class Program
 
         if (promedio >= 7)
         {
-            Console.WriteLine("Estado: APROBADO");
+            Console.WriteLine("Estado: APROBADO")
         }
         else
         {
